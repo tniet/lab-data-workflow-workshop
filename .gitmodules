@@ -3,3 +3,7 @@
 	url = https://github.com/UBC-FRESH/cccandies_demo_input.git
 	datalad-id = 54122293-e9e9-442c-83e4-55ddc01501c0
 	datalad-url = https://github.com/UBC-FRESH/cccandies_demo_input.git
+[submodule "demo_dataset"]
+	path = demo_dataset
+	url = ./demo_dataset
+	datalad-id = d0f0475e-d143-4b90-821b-59469b806d67

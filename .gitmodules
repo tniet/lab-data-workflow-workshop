@@ -5,9 +5,8 @@
 	datalad-url = https://github.com/UBC-FRESH/cccandies_demo_input.git
 [submodule "demo_dataset"]
 	path = demo_dataset
-	url = https://github.com/tniet/workshop20250922-tniet-demo-dataset-local.git
 	datalad-id = d0f0475e-d143-4b90-821b-59469b806d67
 [submodule "demo_dataset"]
 	path = demo_dataset
-	url = ./demo_dataset
+	url = https://github.com/tniet/workshop20250922-tniet-demo-dataset-s3.git
 	datalad-id = d0f0475e-d143-4b90-821b-59469b806d67
